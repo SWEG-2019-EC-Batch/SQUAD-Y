@@ -9,17 +9,17 @@ int main(){
  if (num==0){
   cout<<"you enetered 0"<<endl;
   return 0;}
- while (num!=0){
+ while (num!=0){ //while loop
   int rem =num%10;
   sum+=rem;
   rev=(rev*10) +rem;
   num/=10;
  }
- for (;num!=0;num/=10){
+ for (;num!=0;num/=10){ //for loop
   int rem =num%10;
   sum+=rem;
   rev=(rev*10) +rem;
- do{
+ do{ //do while loop
   int rem =num%10;
   sum+=rem;
   rev=(rev*10) +rem;
