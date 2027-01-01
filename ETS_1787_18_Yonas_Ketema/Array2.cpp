@@ -14,9 +14,9 @@ int main() {
      cout<<flags[i]<<", ";
      cout<<endl;
      }
-    /* cout<<flags[1];
-     char grades[3] = {'A', 'B', 'C'};
-    string names[4] = {"Sara", "yonii"};*/ 
+    cout<<flags[1];
+    //char grades[3] = {'A', 'B', 'C'};
+   // string names[4] = {"Sara", "yonii"}; 
     //cout << ages[0] << endl;   
     //cout << prices[2] << endl;  
     //cout<<flags[2];
