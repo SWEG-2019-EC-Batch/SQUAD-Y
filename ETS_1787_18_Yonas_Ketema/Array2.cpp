@@ -15,13 +15,13 @@ int main() {
      cout<<endl;
      }
     cout<<flags[1];
-    //char grades[3] = {'A', 'B', 'C'};
-   // string names[4] = {"Sara", "yonii"}; 
-    //cout << ages[0] << endl;   
+    char grades[3] = {'A', 'B', 'C'};
+    string names[4] = {"Sara", "yonii"}; 
+    cout << grades[0] << endl;   
     //cout << prices[2] << endl;  
     //cout<<flags[2];
    // cout << grades[2] << endl; 
-    //cout << names[0] << endl;  
+    cout << names[0] << endl;  
     //cout << flags[5] << endl;  
      
     return 0;
