@@ -9,11 +9,11 @@ int main() {
      cout<<prices[i]<<", ";
      cout<<endl;
        }
-   /* float flags[10] = {3.5,17.0,31.3,48.1,5.85};   
+    float flags[10] = {3.5,17.0,31.3,48.1,5.85};   
      for(int i =0; i<3; i++){
-     cout<<flags[2]<<", ";
+     cout<<flags[i]<<", ";
      cout<<endl;
-     }*/
+     }
     /* cout<<flags[1];
      char grades[3] = {'A', 'B', 'C'};
     string names[4] = {"Sara", "yonii"};*/ 
